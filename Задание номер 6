@@ -1,0 +1,16 @@
+#Угадай число
+import random
+
+secret = random.randint(1, 10)
+
+for attempt in range(1, 4):
+    guess = int(input(f"Попытка {attempt}. Введите число от 1 до 10: "))
+    if guess == secret:
+        print("Угадали!")
+        break
+    elif guess < secret:
+        print("Неверно! Загаданное число больше!")
+    else:
+        print("Неверно! Загаодоное число меньше!")
+else:
+    print(f" Попытки закончились, Загаданное число: {secret}")
